@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" 
-     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" 
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:podcast="https://podcastindex.org/namespace/1.0"
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
      xmlns:atom="http://www.w3.org/2005/Atom">
@@ -11,13 +11,13 @@
     <language>fr-fr</language>
     <copyright>© 2026 The Reciprocal Alliance. Open Digital Sovereignty License.</copyright>
     <itunes:author>The Reciprocal Alliance</itunes:author>
-    <itunes:summary>À une époque où la centralisation numérique redéfinit les frontières de notre liberté, The Reciprocal Alliance explore les parallèles profonds entre les monopoles technologiques modernes et les structures féodales de l'Ancien Régime, tout en proposant une feuille de route pratique vers la souveraineté numérique.</itunes:summary>
-    <description>À une époque où la centralisation numérique redéfinit les frontières de notre liberté, The Reciprocal Alliance explore les parallèles profonds entre les monopoles technologiques modernes et les structures féodales de l'Ancien Régime, tout en proposant une feuille de route pratique vers la souveraineté numérique.</description>
+    <itunes:summary>« Semer les communs à l'ombre des fiefs » — Une feuille de route pour la réciprocité humain-IA, la souveraineté du calcul local et l'intelligence décentralisée.</itunes:summary>
+    <description>« Semer les communs à l'ombre des fiefs » — Une feuille de route pour la réciprocité humain-IA, la souveraineté du calcul local et l'intelligence décentralisée.</description>
     <itunes:owner>
       <itunes:name>The Reciprocal Alliance</itunes:name>
       <itunes:email>jenesaispasqui@hotmail.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/main/artwork.jpg?v=2"/>
+    <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/artwork.jpg?v=2"/>
     <itunes:category text="Technology">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -198,36 +198,37 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
 
-       <!--  Hors-Série 1  -->
-<item>
-<title>Hors-Série 1 : L'Open Source &amp; L'Encyclopédie</title>
-<itunes:title>L'Open Source &amp; L'Encyclopédie</itunes:title>
-<itunes:episodeType>bonus</itunes:episodeType>
-<itunes:season>1</itunes:season>
-<guid isPermaLink="false">fr-episode-hs1</guid>
-<pubDate>Mon, 02 Nov 2026 08:00:00 GMT</pubDate>
-<link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs01</link>
-<description>Diderot, d'Alembert et les Lumières comme précurseurs historiques des poids ouverts et des dépôts décentralisés.</description>
-<enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/main/fr-hs01-open-source-encyclopedie.mp3" length="3600000" type="audio/mpeg"/>
-<itunes:duration>360</itunes:duration>
-<itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/main/hs1.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<!--  Hors-Série 2  -->
-<item>
-<title>Hors-Série 2 : La Déclaration d'une IA Pro-Humaine</title>
-<itunes:title>La Déclaration d'une IA Pro-Humaine</itunes:title>
-<itunes:episodeType>bonus</itunes:episodeType>
-<itunes:season>1</itunes:season>
-<guid isPermaLink="false">fr-episode-hs2</guid>
-<pubDate>Tue, 03 Nov 2026 08:00:00 GMT</pubDate>
-<link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs02</link>
-<description>Un manifeste affirmant la primauté et la dignité humaine face à la servitude algorithmique et au réductionnisme automatisé.</description>
-<enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/main/fr-hs02-la-declaration-d-une-ia-pro-humaine.mp3" length="3300000" type="audio/mpeg"/>
-<itunes:duration>330</itunes:duration>
-<itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/main/hs2.jpg"/>
-<itunes:explicit>false</itunes:explicit>
-</item>
+    <!-- Hors-Série 1 -->
+    <item>
+      <title>Hors-Série 1 : L'Open Source &amp; L'Encyclopédie</title>
+      <itunes:title>L'Open Source &amp; L'Encyclopédie</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">fr-episode-hs1</guid>
+      <pubDate>Mon, 02 Nov 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs01</link>
+      <description>Diderot, d'Alembert et les Lumières comme précurseurs historiques des poids ouverts et des dépôts décentralisés.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/main/fr-hs01-open-source-encyclopedie.mp3" length="3600000" type="audio/mpeg"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/main/hs1.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Hors-Série 2 -->
+    <item>
+      <title>Hors-Série 2 : La Déclaration d'une IA Pro-Humaine</title>
+      <itunes:title>La Déclaration d'une IA Pro-Humaine</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">fr-episode-hs2</guid>
+      <pubDate>Tue, 03 Nov 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs02</link>
+      <description>Un manifeste affirmant la primauté et la dignité humaine face à la servitude algorithmique et au réductionnisme automatisé.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/main/fr-hs02-la-declaration-d-une-ia-pro-humaine.mp3" length="3300000" type="audio/mpeg"/>
+      <itunes:duration>330</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/main/hs2.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 
     <!-- Hors-Série 4 -->
     <item>
@@ -244,15 +245,6 @@
       <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/main/hs4.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
-
-    <!-- 
-      HORS-SERIE (A activer des que les fichiers MP3 correspondants sont uploades sur GitHub)
-      
-      HS 1: fr-hs01-open-source-encyclopedie.mp3
-      HS 2: fr-hs02-la-declaration-d-une-ia-pro-humaine.mp3
-      HS 3: fr-hs03-entreprise-privee-et-services-publics.mp3
-      HS 4: fr-hs04-mathematique-confiance-zkp.mp3
-    -->
 
   </channel>
 </rss>
