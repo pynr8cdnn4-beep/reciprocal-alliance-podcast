@@ -246,5 +246,21 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
 
+    <!-- Hors-Série 5 -->
+    <item>
+      <title>Hors-Série 5 : Le Projet Tapestry</title>
+      <itunes:title>Le Projet Tapestry</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">fr-episode-hs5</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs05</link>
+      <description>Entraînement fédéré, dérivés souverains et résidence locale des données. Analyse du Milestone Zero de l'AI Alliance et mise en perspective de la gouvernance de consortium face à la conséquence vérifiable.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/fr-hs05-le-projet-tapestry.mp3" length="3500000" type="audio/mpeg"/>
+      <itunes:duration>350</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs5.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
   </channel>
 </rss>
