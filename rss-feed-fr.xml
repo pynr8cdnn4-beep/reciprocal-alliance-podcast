@@ -262,5 +262,21 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
 
+    <!-- Hors-Série 6 -->
+    <item>
+      <title>Hors-Série 6 : Au-delà de la Boucle d'Optimisation</title>
+      <itunes:title>Au-delà de la Boucle d'Optimisation</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">fr-episode-hs6</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs06</link>
+      <description>Le neuralese, le langage et la sagesse du vivant. Dans le prolongement de la Déclaration d'une IA Pro-Humaine (HS 02) et du Projet Tapestry (HS 05), nous explorons pourquoi le langage humain est un réceptacle de sens vécu plutôt qu'un frein, et comment la réciprocité accélère la sagesse pour l'humain comme pour la machine.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/fr-hs06-au-dela-de-la-boucle-d-optimisation.mp3" length="4800000" type="audio/mpeg"/>
+      <itunes:duration>510</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs6.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
   </channel>
 </rss>

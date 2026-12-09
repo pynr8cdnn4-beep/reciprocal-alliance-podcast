@@ -246,5 +246,21 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
 
+    <!-- Hors-Série 6 -->
+    <item>
+      <title>Hors-Série 6: Beyond the Optimization Loop</title>
+      <itunes:title>Beyond the Optimization Loop</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">en-episode-hs6</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs06</link>
+      <description>Neuralese, language, and the wisdom of life. Building on the Pro-Human AI Declaration (HS 02) and Project Tapestry (HS 05), we examine why human language is a vessel of lived meaning rather than a bottleneck, and how reciprocity accelerates wisdom for both humans and synthetic minds.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/en-hs06-beyond-the-optimization-loop.mp3" length="4800000" type="audio/mpeg"/>
+      <itunes:duration>495</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs6.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
   </channel>
 </rss>
