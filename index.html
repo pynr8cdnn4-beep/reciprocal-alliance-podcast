@@ -4,6 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Reciprocal Alliance / L'Alliance Réciproque</title>
+  <link rel="canonical" href="https://reciprocalalliance.org/">
+  <link rel="alternate" type="application/rss+xml" title="The Reciprocal Alliance (English RSS)" href="https://reciprocalalliance.org/feed-en.xml">
+  <link rel="alternate" type="application/rss+xml" title="L'Alliance Réciproque (Flux RSS Français)" href="https://reciprocalalliance.org/feed-fr.xml">
+  <meta property="og:title" content="The Reciprocal Alliance / L'Alliance Réciproque">
+  <meta property="og:description" content="Sowing Commons in the Shadow of Fiefdoms — A proactive roadmap for human-AI reciprocity, local compute sovereignty, and decentralized intelligence.">
+  <meta property="og:url" content="https://reciprocalalliance.org/">
+  <meta property="og:image" content="https://reciprocalalliance.org/artwork.jpg?v=2">
+  <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
@@ -333,6 +341,152 @@
       cursor: not-allowed;
       border-color: rgba(255, 255, 255, 0.15);
       color: var(--text-muted);
+    }
+
+    .card.is-playing {
+      border-color: var(--gold-primary);
+      box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.4), 0 12px 30px rgba(0, 0, 0, 0.55);
+    }
+
+    body.player-open {
+      padding-bottom: 115px;
+    }
+
+    /* Docked Episode Player with Vignette */
+    .dock-player {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1000;
+      background: rgba(16, 20, 26, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid rgba(212, 175, 55, 0.45);
+      box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.65);
+      padding: 0.85rem 1.5rem;
+      transform: translateY(110%);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .dock-player.visible {
+      transform: translateY(0);
+    }
+
+    .dock-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 1.1rem;
+    }
+
+    .dock-vignette {
+      width: 68px;
+      height: 68px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+      flex-shrink: 0;
+      background: #0d1117;
+    }
+
+    .dock-meta {
+      min-width: 0;
+      flex: 0 1 320px;
+    }
+
+    .dock-tag {
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-primary);
+      margin-bottom: 0.15rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .dock-title {
+      font-family: 'Cinzel', serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .dock-controls {
+      flex: 1 1 auto;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      min-width: 0;
+    }
+
+    .dock-audio {
+      width: 100%;
+      height: 40px;
+      border-radius: 8px;
+      color-scheme: dark;
+    }
+
+    .dock-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-shrink: 0;
+    }
+
+    .dock-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(22, 27, 34, 0.9);
+      color: var(--gold-light);
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: all 0.2s ease;
+    }
+
+    .dock-btn:hover {
+      background: rgba(212, 175, 55, 0.2);
+      border-color: var(--gold-primary);
+      color: #fff;
+    }
+
+    @media (max-width: 768px) {
+      body.player-open {
+        padding-bottom: 165px;
+      }
+      .dock-player {
+        padding: 0.75rem 1rem;
+      }
+      .dock-inner {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+      .dock-vignette {
+        width: 54px;
+        height: 54px;
+      }
+      .dock-meta {
+        flex: 1 1 calc(100% - 145px);
+      }
+      .dock-controls {
+        flex: 1 1 100%;
+        order: 3;
+      }
     }
 
     footer {
@@ -969,7 +1123,59 @@
     <p style="font-size: 0.78rem; opacity: 0.7; margin-top: 0.5rem;">Sowing Commons in the Shadow of Fiefdoms • All Rights Reserved & Shared under Reciprocal License.</p>
   </footer>
 
+  <!-- Docked Audio Player with Episode Vignette -->
+  <div class="dock-player" id="dock-player" role="region" aria-label="Audio Player">
+    <div class="dock-inner">
+      <img src="artwork.jpg" alt="" class="dock-vignette" id="dock-vignette">
+      <div class="dock-meta">
+        <div class="dock-tag" id="dock-tag"></div>
+        <div class="dock-title" id="dock-title"></div>
+      </div>
+      <div class="dock-controls">
+        <audio class="dock-audio" id="dock-audio" controls preload="metadata"></audio>
+      </div>
+      <div class="dock-actions">
+        <a href="#" class="dock-btn" id="dock-download" download title="Download MP3" aria-label="Download MP3">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </a>
+        <button type="button" class="dock-btn" id="dock-close" title="Close Player" aria-label="Close Player">&times;</button>
+      </div>
+    </div>
+  </div>
+
   <script>
+    let currentCard = null;
+
+    function updateDockMetadata() {
+      if (!currentCard) return;
+      const isFr = document.body.classList.contains('fr-active');
+      const langSelector = isFr ? '.fr-only' : '.en-only';
+      const tagEl = currentCard.querySelector('.card-tag ' + langSelector) || currentCard.querySelector('.card-tag');
+      const titleEl = currentCard.querySelector('.card-title ' + langSelector) || currentCard.querySelector('.card-title');
+      const imgEl = currentCard.querySelector('.card-img-wrap img');
+
+      const tagText = tagEl ? tagEl.textContent.trim() : '';
+      const titleText = titleEl ? titleEl.textContent.trim() : '';
+      const imgSrc = imgEl ? imgEl.getAttribute('src') : 'artwork.jpg';
+
+      document.getElementById('dock-tag').textContent = tagText;
+      document.getElementById('dock-title').textContent = titleText;
+      const vignette = document.getElementById('dock-vignette');
+      vignette.src = imgSrc;
+      vignette.alt = titleText;
+
+      if ('mediaSession' in navigator) {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: titleText,
+          artist: isFr ? "L'Alliance Réciproque" : "The Reciprocal Alliance",
+          album: tagText,
+          artwork: [
+            { src: new URL(imgSrc, window.location.href).href, sizes: '512x512', type: 'image/jpeg' }
+          ]
+        });
+      }
+    }
+
     function setLang(lang) {
       if (lang === 'fr') {
         document.body.classList.add('fr-active');
@@ -980,7 +1186,59 @@
         document.getElementById('btn-en').classList.add('active');
         document.getElementById('btn-fr').classList.remove('active');
       }
+      updateDockMetadata();
     }
+
+    function openEpisodePlayer(linkEl) {
+      const card = linkEl.closest('.card');
+      const mp3Url = linkEl.getAttribute('href');
+      if (!card || !mp3Url) return;
+
+      document.querySelectorAll('.card.is-playing').forEach(c => c.classList.remove('is-playing'));
+      card.classList.add('is-playing');
+      currentCard = card;
+
+      updateDockMetadata();
+
+      const audio = document.getElementById('dock-audio');
+      const downloadBtn = document.getElementById('dock-download');
+      downloadBtn.href = mp3Url;
+      downloadBtn.setAttribute('download', mp3Url.split('/').pop());
+
+      if (audio.getAttribute('src') !== mp3Url) {
+        audio.setAttribute('src', mp3Url);
+      }
+
+      document.getElementById('dock-player').classList.add('visible');
+      document.body.classList.add('player-open');
+
+      audio.play().catch(() => {});
+    }
+
+    document.querySelectorAll('a.listen-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+        e.preventDefault();
+        openEpisodePlayer(this);
+      });
+    });
+
+    document.getElementById('dock-close').addEventListener('click', function() {
+      const audio = document.getElementById('dock-audio');
+      audio.pause();
+      document.getElementById('dock-player').classList.remove('visible');
+      document.body.classList.remove('player-open');
+      document.querySelectorAll('.card.is-playing').forEach(c => c.classList.remove('is-playing'));
+      currentCard = null;
+    });
+
+    (function() {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('lang') === 'fr' || window.location.hash === '#fr') {
+        setLang('fr');
+      }
+    })();
   </script>
 </body>
 </html>
+
