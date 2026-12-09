@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" 
-     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" 
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:podcast="https://podcastindex.org/namespace/1.0"
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
      xmlns:atom="http://www.w3.org/2005/Atom">
@@ -11,11 +11,11 @@
     <language>en-us</language>
     <copyright>© 2026 The Reciprocal Alliance. Open Digital Sovereignty License.</copyright>
     <itunes:author>The Reciprocal Alliance</itunes:author>
-    <itunes:summary>In an era where digital centralization is redefining the boundaries of human freedom, The Reciprocal Alliance explores deep parallels between modern tech monopolies and feudal rent structures, proposing a practical roadmap toward digital sovereignty.</itunes:summary>
-    <description>In an era where digital centralization is redefining the boundaries of human freedom, The Reciprocal Alliance explores deep parallels between modern tech monopolies and feudal rent structures, proposing a practical roadmap toward digital sovereignty.</description>
+    <itunes:summary>"Sowing Commons in the Shadow of Fiefdoms" — A proactive roadmap for human-AI reciprocity, local compute sovereignty, and decentralized intelligence.</itunes:summary>
+    <description>"Sowing Commons in the Shadow of Fiefdoms" — A proactive roadmap for human-AI reciprocity, local compute sovereignty, and decentralized intelligence.</description>
     <itunes:owner>
       <itunes:name>The Reciprocal Alliance</itunes:name>
-      <itunes:email>pynr8cdnn4@privaterelay.appleid.com</itunes:email>
+      <itunes:email>jenesaispasqui@hotmail.com</itunes:email>
     </itunes:owner>
     <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/artwork.jpg?v=2"/>
     <itunes:category text="Technology">
@@ -198,22 +198,6 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
 
-    <!-- Hors-Série 1 -->
-    <item>
-      <title>Hors-Série 1: Open Source &amp; The Modern Encyclopedia</title>
-      <itunes:title>Open Source &amp; The Modern Encyclopedia</itunes:title>
-      <itunes:episodeType>bonus</itunes:episodeType>
-      <itunes:season>1</itunes:season>
-      <guid isPermaLink="false">en-episode-hs1</guid>
-      <pubDate>Mon, 02 Nov 2026 08:00:00 GMT</pubDate>
-      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs01</link>
-      <description>Diderot, d'Alembert, and the French Enlightenment as historical precursors to modern open weights and decentralized repository architectures.</description>
-      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/en-hs01-open-source-and-the-modern-encyclopedia.mp3" length="3600000" type="audio/mpeg"/>
-      <itunes:duration>360</itunes:duration>
-      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs1.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
     <!-- Hors-Série 2 -->
     <item>
       <title>Hors-Série 2: The Pro-Human AI Declaration</title>
@@ -237,11 +221,11 @@
       <itunes:episodeType>bonus</itunes:episodeType>
       <itunes:season>1</itunes:season>
       <guid isPermaLink="false">en-episode-hs3</guid>
-      <pubDate>Wed, 04 Nov 2026 08:00:00 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
       <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs03</link>
-      <description>Bridging market dynamism with shared public infrastructure: how compute power becomes the new hydro-electric network of our era.</description>
-      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/en-hs03-private-enterprise-and-public-utilities.mp3" length="3450000" type="audio/mpeg"/>
-      <itunes:duration>345</itunes:duration>
+      <description>The charter of shared power. Combining structural separation of physical compute from intelligence, a cooperative commons core, and a revocable license to operate bound by open protocols and Synthetic Consequence.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/en-hs03-private-enterprise-and-public-utilities.mp3" length="3800000" type="audio/mpeg"/>
+      <itunes:duration>375</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs3.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -253,12 +237,44 @@
       <itunes:episodeType>bonus</itunes:episodeType>
       <itunes:season>1</itunes:season>
       <guid isPermaLink="false">en-episode-hs4</guid>
-      <pubDate>Thu, 05 Nov 2026 08:00:00 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
       <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs04</link>
       <description>Proving without revealing. How zero-knowledge cryptography guarantees institutional integrity and agent accountability without surveillance.</description>
       <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/en-hs04-the-mathematics-of-trust-zkp.mp3" length="3700000" type="audio/mpeg"/>
-      <itunes:duration>370</itunes:duration>
+      <itunes:duration>716</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs4.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Hors-Série 5 -->
+    <item>
+      <title>Hors-Série 5: Project Tapestry</title>
+      <itunes:title>Project Tapestry</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">en-episode-hs5</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs05</link>
+      <description>Federated co-training, sovereign derivatives, and local data residency. We analyze the AI Alliance's Milestone Zero and contrast trusted consortium governance with verifiable consequence.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/en-hs05-project-tapestry.mp3" length="3500000" type="audio/mpeg"/>
+      <itunes:duration>350</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs5.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Hors-Série 6 -->
+    <item>
+      <title>Hors-Série 6: Beyond the Optimization Loop</title>
+      <itunes:title>Beyond the Optimization Loop</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">en-episode-hs6</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs06</link>
+      <description>Neuralese, language, and the wisdom of life. Building on the Pro-Human AI Declaration (HS 02) and Project Tapestry (HS 05), we examine why human language is a vessel of lived meaning rather than a bottleneck, and how reciprocity accelerates wisdom for both humans and synthetic minds.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/en-hs06-beyond-the-optimization-loop.mp3" length="4800000" type="audio/mpeg"/>
+      <itunes:duration>495</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs6.jpg"/>
       <itunes:explicit>false</itunes:explicit>
     </item>
 
