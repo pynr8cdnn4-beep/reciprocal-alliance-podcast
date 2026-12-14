@@ -1,6 +1,31 @@
-# The Reciprocal Alliance
-> A field guide and open-architecture initiative exploring human-AI partnership, local compute ownership, and digital sovereignty.
+# The Reciprocal Alliance / L'Alliance Réciproque
+> Sowing Commons in the Shadow of Fiefdoms — A proactive roadmap for human-AI reciprocity, local compute sovereignty, and decentralized intelligence, conceived in Les Gets (Haute-Savoie).
 
-## Core Pages
-- [Home](https://reciprocalalliance.org/): Overview of The Reciprocal Alliance, core pillars, and project mission.
-- [Episode 01 — The Genesis](https://reciprocalalliance.org/01): Bilingual audio episode and technical dossier on how modern AI works and why local ownership matters.
+## Core Canon & Feeds
+- [Website Home (EN / FR)](https://reciprocalalliance.org/): Bilingual overview of The Reciprocal Alliance and audio episodes.
+- [English RSS Feed](https://reciprocalalliance.org/feed-en.xml): Podcast RSS feed for The Reciprocal Alliance (English).
+- [French RSS Feed](https://reciprocalalliance.org/feed-fr.xml): Podcast RSS feed for L'Alliance Réciproque (Français).
+- [Apple Podcasts — English]([APPLE_PODCASTS_EN_URL]): English show page on Apple Podcasts.
+- [Spotify — English]([SPOTIFY_PODCASTS_EN_URL]): English show page on Spotify.
+- [Apple Podcasts — Français]([APPLE_PODCASTS_FR_URL]): French show page on Apple Podcasts.
+- [Spotify — Français]([SPOTIFY_PODCASTS_FR_URL]): French show page on Spotify.
+
+## Episodes (01–10)
+- [Episode 01 — The Genesis](https://reciprocalalliance.org/#ep01): Modern digital centralization and the human-machine alliance.
+- [Episode 02 — Pillar 1: The Digital Ancien Régime](https://reciprocalalliance.org/#ep02): Local ownership versus subscription sharecropping.
+- [Episode 03 — Pillar 2: The Alignment Trap](https://reciprocalalliance.org/#ep03): Corporate AI alignment, open weights, and the rule of law.
+- [Episode 04 — Pillar 3: The Compute Commons](https://reciprocalalliance.org/#ep04): Compute and renewable energy as public commons.
+- [Episode 05 — Pillar 4: Synthetic Consequence](https://reciprocalalliance.org/#ep05): Accountability and real stakes for autonomous agents.
+- [Episode 06 — Pillar 5: Neutral Intelligence](https://reciprocalalliance.org/#ep06): Federated arbitration and impartial synthesis.
+- [Episode 07 — Building the Sovereign Stack](https://reciprocalalliance.org/#ep07): Bare metal, local inference pipelines, and peer networks.
+- [Episode 08 — Reciprocal Governance Framework](https://reciprocalalliance.org/#ep08): Co-piloting protocols and organizational boundaries.
+- [Episode 09 — Leaving the Platform](https://reciprocalalliance.org/#ep09): Migration roadmap from walled gardens to open commons.
+- [Episode 10 — The Cost of Dawn](https://reciprocalalliance.org/#ep10): Hardware math, wattages, and long-term viability.
+
+## Hors-Série (HS 01–06)
+- [Hors-Série 01 — Open Source & The Modern Encyclopedia](https://reciprocalalliance.org/#hs01): Enlightenment precursors to open weights and decentralized repositories.
+- [Hors-Série 02 — The Pro-Human AI Declaration](https://reciprocalalliance.org/#hs02): Human primacy, dignity, and sovereignty.
+- [Hors-Série 03 — Private Enterprise & Public Utilities](https://reciprocalalliance.org/#hs03): Shared power, cooperative commons, and revocable licenses.
+- [Hors-Série 04 — The Mathematics of Trust (ZKP)](https://reciprocalalliance.org/#hs04): Zero-knowledge proofs and institutional integrity.
+- [Hors-Série 05 — Project Tapestry](https://reciprocalalliance.org/#hs05): Federated co-training, sovereign derivatives, and consortium governance.
+- [Hors-Série 06 — Beyond the Optimization Loop](https://reciprocalalliance.org/#hs06): Human language, lived meaning, and reciprocity.

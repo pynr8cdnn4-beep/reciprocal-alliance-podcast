@@ -15,6 +15,31 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "PodcastSeries",
+        "@id": "https://reciprocalalliance.org/#podcast-en",
+        "name": "The Reciprocal Alliance",
+        "inLanguage": "en",
+        "url": "https://reciprocalalliance.org/",
+        "webFeed": "https://reciprocalalliance.org/feed-en.xml",
+        "description": "Sowing Commons in the Shadow of Fiefdoms — A proactive roadmap for human-AI reciprocity, local compute sovereignty, and decentralized intelligence."
+      },
+      {
+        "@type": "PodcastSeries",
+        "@id": "https://reciprocalalliance.org/#podcast-fr",
+        "name": "L'Alliance Réciproque",
+        "inLanguage": "fr",
+        "url": "https://reciprocalalliance.org/?lang=fr",
+        "webFeed": "https://reciprocalalliance.org/feed-fr.xml",
+        "description": "Semer les communs à l'ombre des fiefs — Une feuille de route pour la réciprocité humain-IA, la souveraineté du calcul local et l'intelligence décentralisée."
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg-deep: #0d1117;
@@ -134,7 +159,7 @@
       margin-top: 1.5rem;
       display: flex;
       justify-content: center;
-      gap: 1rem;
+      gap: 0.85rem;
       flex-wrap: wrap;
     }
 
@@ -142,7 +167,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      padding: 0.5rem 1.1rem;
+      padding: 0.5rem 1.05rem;
       border-radius: 8px;
       border: 1px solid var(--border-subtle);
       background: rgba(22, 27, 34, 0.9);
@@ -305,7 +330,6 @@
       border-color: var(--gold-primary);
     }
 
-    
     .badge-soon {
       display: inline-block;
       font-size: 0.68rem;
@@ -336,13 +360,6 @@
       white-space: nowrap;
     }
 
-    .listen-link.coming-soon {
-      opacity: 0.5;
-      cursor: not-allowed;
-      border-color: rgba(255, 255, 255, 0.15);
-      color: var(--text-muted);
-    }
-
     .card.is-playing {
       border-color: var(--gold-primary);
       box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.4), 0 12px 30px rgba(0, 0, 0, 0.55);
@@ -352,7 +369,6 @@
       padding-bottom: 115px;
     }
 
-    /* Docked Episode Player with Vignette */
     .dock-player {
       position: fixed;
       left: 0;
@@ -544,16 +560,29 @@
       <span class="en-only">"Sowing Commons in the Shadow of Fiefdoms" — A proactive roadmap for human-AI reciprocity, local compute sovereignty, and decentralized intelligence.</span>
       <span class="fr-only">« Semer les communs à l'ombre des fiefs » — Une feuille de route pour la réciprocité humain-IA, la souveraineté du calcul local et l'intelligence décentralisée.</span>
     </p>
-    <div class="meta-location">Recorded & Conceived in Les Gets (Haute-Savoie) • One Human, One AI</div>
-    
+    <div class="meta-location">Recorded &amp; Conceived in Les Gets (Haute-Savoie) • One Human, One AI</div>
+
     <div class="feed-buttons">
-      <a href="feed-en.xml" class="feed-btn en-only" target="_blank">
+      <a href="feed-en.xml" class="feed-btn en-only" target="_blank" rel="noopener noreferrer">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="6.18" cy="17.82" r="2.18"/><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"/></svg>
-        Subscribe (English RSS)
+        English RSS
       </a>
-      <a href="feed-fr.xml" class="feed-btn fr-only" target="_blank">
+      <a href="[APPLE_PODCASTS_EN_URL]" class="feed-btn en-only" target="_blank" rel="noopener noreferrer">
+        Apple Podcasts (EN)
+      </a>
+      <a href="[SPOTIFY_PODCASTS_EN_URL]" class="feed-btn en-only" target="_blank" rel="noopener noreferrer">
+        Spotify (EN)
+      </a>
+
+      <a href="feed-fr.xml" class="feed-btn fr-only" target="_blank" rel="noopener noreferrer">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="6.18" cy="17.82" r="2.18"/><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"/></svg>
-        S'abonner (Flux RSS Français)
+        Flux RSS Français
+      </a>
+      <a href="[APPLE_PODCASTS_FR_URL]" class="feed-btn fr-only" target="_blank" rel="noopener noreferrer">
+        Apple Podcasts (FR)
+      </a>
+      <a href="[SPOTIFY_PODCASTS_FR_URL]" class="feed-btn fr-only" target="_blank" rel="noopener noreferrer">
+        Spotify (FR)
       </a>
     </div>
   </header>
@@ -929,8 +958,8 @@
             <span class="fr-only">Hors-Série 01 • Cahier Spécial</span>
           </div>
           <h4 class="card-title">
-            <span class="en-only">Hors-Série 1: Open Source & The Modern Encyclopedia</span>
-            <span class="fr-only">Hors-Série 1 : L'Open Source & L'Encyclopédie</span>
+            <span class="en-only">Hors-Série 1: Open Source &amp; The Modern Encyclopedia</span>
+            <span class="fr-only">Hors-Série 1 : L'Open Source &amp; L'Encyclopédie</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Diderot, d'Alembert, and the French Enlightenment as historical precursors to modern open weights and decentralized repository architectures.</span>
@@ -993,8 +1022,8 @@
             <span class="fr-only">Hors-Série 03 • Cahier Spécial</span>
           </div>
           <h4 class="card-title">
-            <span class="en-only">Hors-Série 3: Private Enterprise & Public Utilities</span>
-            <span class="fr-only">Hors-Série 3 : Entreprise Privée & Services Publics</span>
+            <span class="en-only">Hors-Série 3: Private Enterprise &amp; Public Utilities</span>
+            <span class="fr-only">Hors-Série 3 : Entreprise Privée &amp; Services Publics</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">The charter of shared power. Combining structural separation of physical compute from intelligence, a cooperative commons core, and a revocable license to operate bound by open protocols and Synthetic Consequence.</span>
@@ -1120,7 +1149,7 @@
   <footer>
     <p><strong>The Reciprocal Alliance / L'Alliance Réciproque</strong></p>
     <p>Conceived and published under an open digital sovereignty charter in Les Gets, Haute-Savoie.</p>
-    <p style="font-size: 0.78rem; opacity: 0.7; margin-top: 0.5rem;">Sowing Commons in the Shadow of Fiefdoms • All Rights Reserved & Shared under Reciprocal License.</p>
+    <p style="font-size: 0.78rem; opacity: 0.7; margin-top: 0.5rem;">Sowing Commons in the Shadow of Fiefdoms • All Rights Reserved &amp; Shared under Reciprocal License.</p>
   </footer>
 
   <!-- Docked Audio Player with Episode Vignette -->
@@ -1239,6 +1268,11 @@
       }
     })();
   </script>
+
+  <!-- Cloudflare Web Analytics: if your domain is proxied through Cloudflare, you can enable
+       Web Analytics automatically in the Cloudflare dashboard without manually pasting the beacon,
+       or paste your token below if installing manually:
+  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "[CF_WEB_ANALYTICS_TOKEN]"}'></script>
+  -->
 </body>
 </html>
-

@@ -3,14 +3,22 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://reciprocalalliance.org/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reciprocalalliance.org/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://reciprocalalliance.org/?lang=fr"/>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://reciprocalalliance.org/01</loc>
+    <loc>https://reciprocalalliance.org/feed-en.xml</loc>
     <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reciprocalalliance.org/feed-fr.xml</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 </urlset>
