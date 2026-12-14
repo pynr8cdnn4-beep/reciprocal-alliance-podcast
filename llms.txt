@@ -5,10 +5,10 @@
 - [Website Home (EN / FR)](https://reciprocalalliance.org/): Bilingual overview of The Reciprocal Alliance and audio episodes.
 - [English RSS Feed](https://reciprocalalliance.org/feed-en.xml): Podcast RSS feed for The Reciprocal Alliance (English).
 - [French RSS Feed](https://reciprocalalliance.org/feed-fr.xml): Podcast RSS feed for L'Alliance Réciproque (Français).
-- [Apple Podcasts — English]([APPLE_PODCASTS_EN_URL]): English show page on Apple Podcasts.
-- [Spotify — English]([SPOTIFY_PODCASTS_EN_URL]): English show page on Spotify.
-- [Apple Podcasts — Français]([APPLE_PODCASTS_FR_URL]): French show page on Apple Podcasts.
-- [Spotify — Français]([SPOTIFY_PODCASTS_FR_URL]): French show page on Spotify.
+- [Apple Podcasts — English](https://podcasts.apple.com/podcast/the-reciprocal-alliance/id6827588832): English show page on Apple Podcasts.
+- [Spotify — English](https://open.spotify.com/show/3pENLxFQpsKCw5YeCKAewR): English show page on Spotify.
+- [Apple Podcasts — Français](https://podcasts.apple.com/podcast/the-reciprocal-alliance-fran%C3%A7ais/id6826286393): French show page on Apple Podcasts.
+- [Spotify — Français](https://open.spotify.com/show/28ij1rfGBGSJg7Izddadr9): French show page on Spotify.
 
 ## Episodes (01–10)
 - [Episode 01 — The Genesis](https://reciprocalalliance.org/#ep01): Modern digital centralization and the human-machine alliance.
