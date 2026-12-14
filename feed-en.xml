@@ -198,6 +198,22 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
 
+    <!-- Hors-Série 1 -->
+    <item>
+      <title>Hors-Série 1: Open Source &amp; The Modern Encyclopedia</title>
+      <itunes:title>Open Source &amp; The Modern Encyclopedia</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">en-episode-hs1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/#hs01</link>
+      <description>Diderot, d'Alembert, and the French Enlightenment as historical precursors to modern open weights and decentralized repository architectures.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/en-hs01-open-source-encyclopedia.mp3" length="3500000" type="audio/mpeg"/>
+      <itunes:duration>350</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs1.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
     <!-- Hors-Série 2 -->
     <item>
       <title>Hors-Série 2: The Pro-Human AI Declaration</title>
