@@ -1,0 +1,6 @@
+# The Reciprocal Alliance
+> A field guide and open-architecture initiative exploring human-AI partnership, local compute ownership, and digital sovereignty.
+
+## Core Pages
+- [Home](https://reciprocalalliance.org/): Overview of The Reciprocal Alliance, core pillars, and project mission.
+- [Episode 01 — The Genesis](https://reciprocalalliance.org/01): Bilingual audio episode and technical dossier on how modern AI works and why local ownership matters.
