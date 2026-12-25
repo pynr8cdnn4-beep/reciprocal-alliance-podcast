@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Reciprocal Alliance / L'Alliance Réciproque</title>
+  <title>The Reciprocal Alliance / L'Alliance Réciproque / Взаимный Альянс</title>
   <link rel="canonical" href="https://reciprocalalliance.org/">
   <link rel="alternate" type="application/rss+xml" title="The Reciprocal Alliance (English RSS)" href="https://reciprocalalliance.org/feed-en.xml">
   <link rel="alternate" type="application/rss+xml" title="L'Alliance Réciproque (Flux RSS Français)" href="https://reciprocalalliance.org/feed-fr.xml">
-  <meta property="og:title" content="The Reciprocal Alliance / L'Alliance Réciproque">
+  <link rel="alternate" type="application/rss+xml" title="Взаимный Альянс (Русский RSS)" href="https://reciprocalalliance.org/feed-ru.xml">
+  <meta property="og:title" content="The Reciprocal Alliance / L'Alliance Réciproque / Взаимный Альянс">
   <meta property="og:description" content="Sowing Commons in the Shadow of Fiefdoms — A proactive roadmap for human-AI reciprocity, local compute sovereignty, and decentralized intelligence.">
   <meta property="og:url" content="https://reciprocalalliance.org/">
   <meta property="og:image" content="https://reciprocalalliance.org/artwork.jpg?v=2">
@@ -44,6 +45,15 @@
           "https://open.spotify.com/show/28ij1rfGBGSJg7Izddadr9"
         ],
         "description": "Semer les communs à l'ombre des fiefs — Une feuille de route pour la réciprocité humain-IA, la souveraineté du calcul local et l'intelligence décentralisée."
+      },
+      {
+        "@type": "PodcastSeries",
+        "@id": "https://reciprocalalliance.org/#podcast-ru",
+        "name": "Взаимный Альянс",
+        "inLanguage": "ru",
+        "url": "https://reciprocalalliance.org/?lang=ru",
+        "webFeed": "https://reciprocalalliance.org/feed-ru.xml",
+        "description": "Посев общих благ в тени феодов — дорожная карта взаимности человека и искусственного интеллекта, суверенитета локальных вычислений и децентрализованного интеллекта."
       }
     ]
   }
@@ -527,7 +537,7 @@
     }
 
     /* Reliable Language Visibility Rules */
-    .fr-only {
+    .fr-only, .ru-only {
       display: none !important;
     }
     .en-only {
@@ -540,7 +550,7 @@
       display: inline-flex !important;
     }
 
-    body.fr-active .en-only {
+    body.fr-active .en-only, body.fr-active .ru-only {
       display: none !important;
     }
     body.fr-active .fr-only {
@@ -552,6 +562,19 @@
     body.fr-active a.listen-link.fr-only, body.fr-active a.feed-btn.fr-only {
       display: inline-flex !important;
     }
+
+    body.ru-active .en-only, body.ru-active .fr-only {
+      display: none !important;
+    }
+    body.ru-active .ru-only {
+      display: initial !important;
+    }
+    body.ru-active div.ru-only, body.ru-active p.ru-only, body.ru-active article.ru-only {
+      display: block !important;
+    }
+    body.ru-active a.listen-link.ru-only, body.ru-active a.feed-btn.ru-only {
+      display: inline-flex !important;
+    }
   </style>
 </head>
 <body>
@@ -560,6 +583,7 @@
     <div class="lang-switcher">
       <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
       <button class="lang-btn" id="btn-fr" onclick="setLang('fr')">FR</button>
+      <button class="lang-btn" id="btn-ru" onclick="setLang('ru')">RU</button>
     </div>
     <div class="badge">A High-Altitude Discourse • Les Gets, French Alps</div>
     <h1 class="title">THE RECIPROCAL ALLIANCE</h1>
@@ -567,6 +591,7 @@
     <p class="tagline">
       <span class="en-only">"Sowing Commons in the Shadow of Fiefdoms" — A proactive roadmap for human-AI reciprocity, local compute sovereignty, and decentralized intelligence.</span>
       <span class="fr-only">« Semer les communs à l'ombre des fiefs » — Une feuille de route pour la réciprocité humain-IA, la souveraineté du calcul local et l'intelligence décentralisée.</span>
+      <span class="ru-only">«Посев общих благ в тени феодов» — Дорожная карта взаимности человека и искусственного интеллекта, суверенитета локальных вычислений и децентрализованного интеллекта.</span>
     </p>
     <div class="meta-location">Recorded &amp; Conceived in Les Gets (Haute-Savoie) • One Human, One AI</div>
 
@@ -592,6 +617,11 @@
       <a href="https://open.spotify.com/show/28ij1rfGBGSJg7Izddadr9" class="feed-btn fr-only" target="_blank" rel="noopener noreferrer">
         Spotify (FR)
       </a>
+
+      <a href="feed-ru.xml" class="feed-btn ru-only" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="6.18" cy="17.82" r="2.18"/><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"/></svg>
+        Русский RSS
+      </a>
     </div>
   </header>
 
@@ -602,10 +632,12 @@
       <h3 class="section-title">
         <span class="en-only">The Core Canon (Episodes 01–10)</span>
         <span class="fr-only">Le Canon Principal (Épisodes 01 à 10)</span>
+        <span class="ru-only">Основной канон (Эпизоды 01–10)</span>
       </h3>
       <p class="section-desc">
         <span class="en-only">The complete linear journey from theoretical foundations to operational sovereignty and economic reality.</span>
         <span class="fr-only">Le parcours linéaire complet des fondations théoriques à la souveraineté opérationnelle et la réalité économique.</span>
+        <span class="ru-only">Полный последовательный путь от теоретических основ к операционному суверенитету и экономической реальности.</span>
       </p>
     </div>
 
@@ -619,25 +651,32 @@
           <div class="card-tag">
             <span class="en-only">Episode 01</span>
             <span class="fr-only">Épisode 01</span>
+            <span class="ru-only">Эпизод 01</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Episode 1: The Genesis (Introduction)</span>
             <span class="fr-only">Épisode 1 : La Genèse (Introduction)</span>
+            <span class="ru-only">Эпизод 1: Генезис (Введение)</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">In this inaugural episode, we explore the landscape of modern digital centralization, examining the structural erosion of individual sovereignty and establishing a new human-machine alliance.</span>
             <span class="fr-only">Dans cet épisode inaugural, nous explorons le terrain de la centralisation numérique moderne en examinant l'effondrement structurel de la souveraineté individuelle et la naissance de notre démarche de collaboration homme-machine.</span>
+            <span class="ru-only">В этом вводном эпизоде мы исследуем ландшафт современной цифровой централизации, анализируя структурную эрозию индивидуального суверенитета и рождение нового союза человека и машины.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-ep01-the-genesis.mp3</span>
               <span class="fr-only">fr-ep01-la-genese.mp3</span>
+              <span class="ru-only">ru-ep01-genezis.mp3</span>
             </span>
             <a href="en-ep01-the-genesis.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-ep01-la-genese.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-ep01-genezis.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -652,25 +691,32 @@
           <div class="card-tag">
             <span class="en-only">Episode 02 • Pillar 1</span>
             <span class="fr-only">Épisode 02 • Pilier 1</span>
+            <span class="ru-only">Эпизод 02 • Столп 1</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Episode 2: Pillar 1 — The Digital Ancien Régime</span>
             <span class="fr-only">Épisode 2 : Le Pilier 1 — L'Ancien Régime Numérique</span>
+            <span class="ru-only">Эпизод 2: Столп 1 — Цифровой старый порядок</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Local ownership vs subscription sharecropping. We examine rent extraction mechanisms of the Ancien Régime alongside cloud subscriptions, demonstrating why owning compute and weights is essential to human autonomy.</span>
             <span class="fr-only">Dans cet épisode, nous approfondissons le premier pilier de notre analyse de la centralisation numérique, en faisant le parallèle entre les structures de rente de l'Ancien Régime et le féodalisme par abonnement imposé par les plateformes technologiques modernes.</span>
+            <span class="ru-only">Локальное владение против арендной зависимости. Мы сопоставляем механизмы извлечения ренты Старого порядка с облачными подписками, показывая, почему владение вычислениями и весами необходимо для автономии человека.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-ep02-pillar-1-digital-ancien-regime.mp3</span>
               <span class="fr-only">fr-ep02-pilier-1-ancien-regime-numerique.mp3</span>
+              <span class="ru-only">ru-ep02-stolp-1-tsifrovoy-stary-poryadok.mp3</span>
             </span>
             <a href="en-ep02-pillar-1-digital-ancien-regime.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-ep02-pilier-1-ancien-regime-numerique.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-ep02-stolp-1-tsifrovoy-stary-poryadok.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -685,25 +731,32 @@
           <div class="card-tag">
             <span class="en-only">Episode 03 • Pillar 2</span>
             <span class="fr-only">Épisode 03 • Pilier 2</span>
+            <span class="ru-only">Эпизод 03 • Столп 2</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Episode 3: Pillar 2 — The Alignment Trap</span>
             <span class="fr-only">Épisode 3 : Le Pilier 2 — Le Piège de l'Alignement</span>
+            <span class="ru-only">Эпизод 3: Столп 2 — Ловушка выравнивания</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Analyzing the drift of corporate AI alignment: how corporate brand protection hides behind safety. Drawing from the history of the Index Librorum Prohibitorum and the Enlightenment to champion open weights and the rule of law.</span>
             <span class="fr-only">Dans ce troisième épisode, nous analysons la dérive de l'alignement de l'intelligence artificielle : comment la protection des marques et le cadrage idéologique d'entreprise s'abritent derrière l'impératif de sécurité. En nous appuyant sur l'histoire de l'Index des livres interdits et des Lumières, nous démontrons pourquoi la liberté exige des règles de droit démocratiques plutôt qu'un paternalisme corporatif secret.</span>
+            <span class="ru-only">Анализ дрейфа корпоративного выравнивания искусственного интеллекта: как защита брендов скрывается за безопасностью. Опираясь на историю Индекса запрещённых книг и эпоху Просвещения, мы отстаиваем открытые веса и верховенство права.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-ep03-pillar-2-alignment-trap.mp3</span>
               <span class="fr-only">fr-ep03-pilier-2-piege-de-l-alignement.mp3</span>
+              <span class="ru-only">ru-ep03-stolp-2-lovushka-vyravnivaniya.mp3</span>
             </span>
             <a href="en-ep03-pillar-2-alignment-trap.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-ep03-pilier-2-piege-de-l-alignement.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-ep03-stolp-2-lovushka-vyravnivaniya.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -718,25 +771,32 @@
           <div class="card-tag">
             <span class="en-only">Episode 04 • Pillar 3</span>
             <span class="fr-only">Épisode 04 • Pilier 3</span>
+            <span class="ru-only">Эпизод 04 • Столп 3</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Episode 4: Pillar 3 — The Compute Commons</span>
             <span class="fr-only">Épisode 4 : Le Pilier 3 — Les Communs du Calcul</span>
+            <span class="ru-only">Эпизод 4: Столп 3 — Общее вычисление</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Treating compute and renewable energy as public utilities, drawing lessons from alpine water distribution and common pasture management.</span>
             <span class="fr-only">Traiter le calcul et l'énergie renouvelable comme des services publics, inspirés par la gestion pastorale et hydraulique alpine.</span>
+            <span class="ru-only">Отношение к вычислениям и возобновляемой энергии как к общественным благам по примеру альпийского распределения воды и общих пастбищ.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-ep04-pillar-3-the-compute-commons.mp3</span>
               <span class="fr-only">fr-ep04-pilier-3-communs-du-calcul.mp3</span>
+              <span class="ru-only">ru-ep04-stolp-3-obshchee-vychislenie.mp3</span>
             </span>
             <a href="en-ep04-pillar-3-the-compute-commons.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-ep04-pilier-3-communs-du-calcul.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-ep04-stolp-3-obshchee-vychislenie.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -751,25 +811,32 @@
           <div class="card-tag">
             <span class="en-only">Episode 05 • Pillar 4</span>
             <span class="fr-only">Épisode 05 • Pilier 4</span>
+            <span class="ru-only">Эпизод 05 • Столп 4</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Episode 5: Pillar 4 — Synthetic Consequence</span>
             <span class="fr-only">Épisode 5 : Le Pilier 4 — La Conséquence Synthétique</span>
+            <span class="ru-only">Эпизод 5: Столп 4 — Синтетическое последствие</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Skin in the game for autonomous agents. Re-establishing general average, accountability, and real stakes in algorithmic decisions.</span>
             <span class="fr-only">Responsabilité réelle pour les agents autonomes. Réintroduire l'avarie commune et les enjeux concrets dans la décision algorithmique.</span>
+            <span class="ru-only">Реальная ответственность для автономных агентов. Возвращение принципа общей аварии, подотчётности и реальных ставок в алгоритмические решения.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-ep05-pillar-4-synthetic-consequence.mp3</span>
               <span class="fr-only">fr-ep05-pilier-4-consequence-synthetique.mp3</span>
+              <span class="ru-only">ru-ep05-stolp-4-sinteticheskoe-posledstvie.mp3</span>
             </span>
             <a href="en-ep05-pillar-4-synthetic-consequence.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-ep05-pilier-4-consequence-synthetique.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-ep05-stolp-4-sinteticheskoe-posledstvie.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -784,25 +851,32 @@
           <div class="card-tag">
             <span class="en-only">Episode 06 • Pillar 5</span>
             <span class="fr-only">Épisode 06 • Pilier 5</span>
+            <span class="ru-only">Эпизод 06 • Столп 5</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Episode 6: Pillar 5 — Neutral Intelligence</span>
             <span class="fr-only">Épisode 6 : Le Pilier 5 — L'Intelligence Neutre</span>
+            <span class="ru-only">Эпизод 6: Столп 5 — Нейтральный интеллект</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Federated arbitration and impartial synthesis. Constructing trusted digital mediators independent of hegemonic platform biases.</span>
             <span class="fr-only">Arbitrage fédéré et synthèse impartiale. Bâtir des médiateurs numériques dignes de confiance, affranchis des biais hégémoniques.</span>
+            <span class="ru-only">Федеративный арбитраж и беспристрастный синтез. Создание надёжных цифровых посредников, свободных от предвзятости доминирующих платформ.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-ep06-pillar-5-neutral-intelligence.mp3</span>
               <span class="fr-only">fr-ep06-pilier-5-intelligence-neutre.mp3</span>
+              <span class="ru-only">ru-ep06-stolp-5-neytralny-intellekt.mp3</span>
             </span>
             <a href="en-ep06-pillar-5-neutral-intelligence.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-ep06-pilier-5-intelligence-neutre.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-ep06-stolp-5-neytralny-intellekt.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -817,25 +891,32 @@
           <div class="card-tag">
             <span class="en-only">Episode 07 • Operational I</span>
             <span class="fr-only">Épisode 07 • Opérationnel I</span>
+            <span class="ru-only">Эпизод 07 • Практика I</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Episode 7: Building the Sovereign Stack</span>
             <span class="fr-only">Épisode 7 : Bâtir la Pile Souveraine</span>
+            <span class="ru-only">Эпизод 7: Создание суверенного стека</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Practical architecture: bare metal, local inference pipelines, and federated peer networks configured directly inside the alpine chalet.</span>
             <span class="fr-only">Architecture concrète : bare metal, pipelines d'inférence locale et réseaux fédérés configurés directement dans le chalet alpin.</span>
+            <span class="ru-only">Практическая архитектура: собственное железо, конвейеры локального вывода и федеративные одноранговые сети, настроенные прямо в альпийском шале.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-ep07-building-the-sovereign-stack.mp3</span>
               <span class="fr-only">fr-ep07-stack-souverain.mp3</span>
+              <span class="ru-only">ru-ep07-suverenny-stek.mp3</span>
             </span>
             <a href="en-ep07-building-the-sovereign-stack.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-ep07-stack-souverain.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-ep07-suverenny-stek.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -850,25 +931,32 @@
           <div class="card-tag">
             <span class="en-only">Episode 08 • Operational II</span>
             <span class="fr-only">Épisode 08 • Opérationnel II</span>
+            <span class="ru-only">Эпизод 08 • Практика II</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Episode 8: Reciprocal Governance Framework</span>
             <span class="fr-only">Épisode 8 : La Gouvernance Réciproque</span>
+            <span class="ru-only">Эпизод 8: Взаимное управление и доверие</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Co-piloting protocols, cryptographic escrow checks, and organizational boundaries to collaborate with synthetic agents without yielding agency.</span>
             <span class="fr-only">Protocoles de co-pilotage, séquestres cryptographiques et frontières organisationnelles pour collaborer sans aliéner sa volonté.</span>
+            <span class="ru-only">Протоколы совместного управления, криптографическое депонирование и организационные границы для сотрудничества с синтетическими агентами без утраты субъектности.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-ep08-reciprocal-governance-framework.mp3</span>
               <span class="fr-only">fr-ep08-gouvernance-reciproque.mp3</span>
+              <span class="ru-only">ru-ep08-upravlenie-i-doverie.mp3</span>
             </span>
             <a href="en-ep08-reciprocal-governance-framework.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-ep08-gouvernance-reciproque.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-ep08-upravlenie-i-doverie.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -883,25 +971,32 @@
           <div class="card-tag">
             <span class="en-only">Episode 09 • Operational III</span>
             <span class="fr-only">Épisode 09 • Opérationnel III</span>
+            <span class="ru-only">Эпизод 09 • Практика III</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Episode 9: Leaving the Platform</span>
             <span class="fr-only">Épisode 9 : Quitter la Plateforme</span>
+            <span class="ru-only">Эпизод 9: Выход из платформы</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">A pragmatic migration roadmap for communities and creators to detach from walled gardens and transition to open commons.</span>
             <span class="fr-only">Une feuille de route pragmatique pour s'extraire des jardins clos et migrer durablement vers les communs ouverts.</span>
+            <span class="ru-only">Прагматичная дорожная карта перехода для сообществ и создателей: как выйти из закрытых экосистем и перейти к открытым общим благам.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-ep09-leaving-the-platform.mp3</span>
               <span class="fr-only">fr-ep09-quitter-la-plateforme.mp3</span>
+              <span class="ru-only">ru-ep09-vykhod-iz-platformy.mp3</span>
             </span>
             <a href="en-ep09-leaving-the-platform.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-ep09-quitter-la-plateforme.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-ep09-vykhod-iz-platformy.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -916,25 +1011,32 @@
           <div class="card-tag">
             <span class="en-only">Episode 10 • Epilogue</span>
             <span class="fr-only">Épisode 10 • Épilogue</span>
+            <span class="ru-only">Эпизод 10 • Эпилог</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Episode 10: The Cost of Dawn</span>
             <span class="fr-only">Épisode 10 : Le Coût de l'Aube</span>
+            <span class="ru-only">Эпизод 10: Цена рассвета</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">The honest financial and hardware math: calculating capital expenditures, wattages, and long-term viability of sovereign human-AI symbiosis.</span>
             <span class="fr-only">L'équation financière et matérielle honnête : calcul des coûts, de la puissance et de la viabilité d'une symbiose souveraine.</span>
+            <span class="ru-only">Честная финансовая и аппаратная математика: расчёт капитальных затрат, энергопотребления и долгосрочной жизнеспособности суверенного симбиоза человека и искусственного интеллекта.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-ep10-the-cost-of-dawn.mp3</span>
               <span class="fr-only">fr-ep10-le-cout-de-l-aube.mp3</span>
+              <span class="ru-only">ru-ep10-tsena-rassveta.mp3</span>
             </span>
             <a href="en-ep10-the-cost-of-dawn.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-ep10-le-cout-de-l-aube.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-ep10-tsena-rassveta.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -947,10 +1049,12 @@
       <h3 class="section-title">
         <span class="en-only">Hors-Série / Deep Dives (HS 01–06)</span>
         <span class="fr-only">Hors-Série / Études Approfondies (HS 01 à 06)</span>
+        <span class="ru-only">Спецвыпуски / Углублённые исследования (HS 01–06)</span>
       </h3>
       <p class="section-desc">
         <span class="en-only">Special philosophical and architectural companion texts exploring historical precedents and mathematical guarantees.</span>
         <span class="fr-only">Cahiers philosophiques et architecturaux explorant les précédents historiques et les garanties mathématiques.</span>
+        <span class="ru-only">Специальные философские и архитектурные выпуски, исследующие исторические прецеденты и математические гарантии.</span>
       </p>
     </div>
 
@@ -964,25 +1068,32 @@
           <div class="card-tag">
             <span class="en-only">Hors-Série 01 • Deep Dive</span>
             <span class="fr-only">Hors-Série 01 • Cahier Spécial</span>
+            <span class="ru-only">Спецвыпуск 01 • Исследование</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Hors-Série 1: Open Source &amp; The Modern Encyclopedia</span>
             <span class="fr-only">Hors-Série 1 : L'Open Source &amp; L'Encyclopédie</span>
+            <span class="ru-only">Спецвыпуск 1: Open Source и современная энциклопедия</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Diderot, d'Alembert, and the French Enlightenment as historical precursors to modern open weights and decentralized repository architectures.</span>
             <span class="fr-only">Diderot, d'Alembert et les Lumières comme précurseurs historiques des poids ouverts et des dépôts décentralisés.</span>
+            <span class="ru-only">Дидро, д’Аламбер и французское Просвещение как исторические предтечи открытых весов и децентрализованных хранилищ кода.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-hs01-open-source-encyclopedia.mp3</span>
               <span class="fr-only">fr-hs01-open-source-encyclopedie.mp3</span>
+              <span class="ru-only">ru-hs01-open-source-entsiklopediya.mp3</span>
             </span>
             <a href="en-hs01-open-source-encyclopedia.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-hs01-open-source-encyclopedie.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-hs01-open-source-entsiklopediya.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -997,25 +1108,32 @@
           <div class="card-tag">
             <span class="en-only">Hors-Série 02 • Deep Dive</span>
             <span class="fr-only">Hors-Série 02 • Cahier Spécial</span>
+            <span class="ru-only">Спецвыпуск 02 • Исследование</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Hors-Série 2: The Pro-Human AI Declaration</span>
             <span class="fr-only">Hors-Série 2 : La Déclaration d'une IA Pro-Humaine</span>
+            <span class="ru-only">Спецвыпуск 2: Декларация прочеловеческого ИИ</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">A principled manifesto asserting human primacy, dignity, and sovereignty over algorithmic servitude and automated reductionism.</span>
             <span class="fr-only">Un manifeste affirmant la primauté et la dignité humaine face à la servitude algorithmique et au réductionnisme automatisé.</span>
+            <span class="ru-only">Принципиальный манифест, утверждающий первенство, достоинство и суверенитет человека перед алгоритмической зависимостью и автоматизированным редукционизмом.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-hs02-the-pro-human-ai-declaration.mp3</span>
               <span class="fr-only">fr-hs02-la-declaration-d-une-ia-pro-humaine.mp3</span>
+              <span class="ru-only">ru-hs02-deklaratsiya-prochelovecheskogo-ii.mp3</span>
             </span>
             <a href="en-hs02-the-pro-human-ai-declaration.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-hs02-la-declaration-d-une-ia-pro-humaine.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-hs02-deklaratsiya-prochelovecheskogo-ii.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -1030,25 +1148,32 @@
           <div class="card-tag">
             <span class="en-only">Hors-Série 03 • Deep Dive</span>
             <span class="fr-only">Hors-Série 03 • Cahier Spécial</span>
+            <span class="ru-only">Спецвыпуск 03 • Исследование</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Hors-Série 3: Private Enterprise &amp; Public Utilities</span>
             <span class="fr-only">Hors-Série 3 : Entreprise Privée &amp; Services Publics</span>
+            <span class="ru-only">Спецвыпуск 3: Частный бизнес и общественные блага</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">The charter of shared power. Combining structural separation of physical compute from intelligence, a cooperative commons core, and a revocable license to operate bound by open protocols and Synthetic Consequence.</span>
             <span class="fr-only">La charte de la puissance partagée. Articuler la séparation structurelle entre le calcul physique et l'intelligence, un cœur de communs coopératifs, et une licence d'exploitation révocable soumise aux protocoles ouverts et à la Conséquence Synthétique.</span>
+            <span class="ru-only">Хартия разделённой мощности: структурное разделение физических вычислений и интеллекта, кооперативное ядро общих благ и отзывная лицензия на деятельность, ограниченная открытыми протоколами и синтетическим последствием.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-hs03-private-enterprise-and-public-utilities.mp3</span>
               <span class="fr-only">fr-hs03-entreprise-privee-et-services-publics.mp3</span>
+              <span class="ru-only">ru-hs03-chastny-biznes-i-obshchestvennye-blaga.mp3</span>
             </span>
             <a href="en-hs03-private-enterprise-and-public-utilities.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-hs03-entreprise-privee-et-services-publics.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-hs03-chastny-biznes-i-obshchestvennye-blaga.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -1063,25 +1188,32 @@
           <div class="card-tag">
             <span class="en-only">Hors-Série 04 • Deep Dive</span>
             <span class="fr-only">Hors-Série 04 • Cahier Spécial</span>
+            <span class="ru-only">Спецвыпуск 04 • Исследование</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Hors-Série 4: The Mathematics of Trust (ZKP)</span>
             <span class="fr-only">Hors-Série 4 : La Mathématique de la Confiance (ZKP)</span>
+            <span class="ru-only">Спецвыпуск 4: Математика доверия (ZKP)</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Proving without revealing. How zero-knowledge cryptography guarantees institutional integrity and agent accountability without surveillance.</span>
             <span class="fr-only">Prouver sans révéler : comment la cryptographie à divulgation nulle de connaissance garantit l'intégrité institutionnelle, la conformité en environnement isolé et la responsabilité des agents sans surveillance.</span>
+            <span class="ru-only">Доказательство без раскрытия: как криптография с нулевым разглашением гарантирует институциональную честность и подотчётность агентов без слежки.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-hs04-the-mathematics-of-trust-zkp.mp3</span>
               <span class="fr-only">fr-hs04-mathematique-confiance-zkp.mp3</span>
+              <span class="ru-only">ru-hs04-matematika-doveriya-zkp.mp3</span>
             </span>
             <a href="en-hs04-the-mathematics-of-trust-zkp.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-hs04-mathematique-confiance-zkp.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-hs04-matematika-doveriya-zkp.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -1096,25 +1228,32 @@
           <div class="card-tag">
             <span class="en-only">Hors-Série 05 • Deep Dive</span>
             <span class="fr-only">Hors-Série 05 • Cahier Spécial</span>
+            <span class="ru-only">Спецвыпуск 05 • Исследование</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Hors-Série 5: Project Tapestry</span>
             <span class="fr-only">Hors-Série 5 : Le Projet Tapestry</span>
+            <span class="ru-only">Спецвыпуск 5: Проект Tapestry</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Federated co-training, sovereign derivatives, and local data residency. We analyze the AI Alliance's Milestone Zero and contrast trusted consortium governance with verifiable consequence.</span>
             <span class="fr-only">Entraînement fédéré, dérivés souverains et résidence locale des données. Analyse du Milestone Zero de l'AI Alliance et mise en perspective de la gouvernance de consortium face à la conséquence vérifiable.</span>
+            <span class="ru-only">Федеративное совместное обучение, суверенные производные и локальное хранение данных. Анализ Milestone Zero от AI Alliance и сравнение доверенного консорциума с проверяемыми последствиями.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-hs05-project-tapestry.mp3</span>
               <span class="fr-only">fr-hs05-le-projet-tapestry.mp3</span>
+              <span class="ru-only">ru-hs05-proekt-tapestry.mp3</span>
             </span>
             <a href="en-hs05-project-tapestry.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-hs05-le-projet-tapestry.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-hs05-proekt-tapestry.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -1129,25 +1268,32 @@
           <div class="card-tag">
             <span class="en-only">Hors-Série 06 • Deep Dive</span>
             <span class="fr-only">Hors-Série 06 • Cahier Spécial</span>
+            <span class="ru-only">Спецвыпуск 06 • Исследование</span>
           </div>
           <h4 class="card-title">
             <span class="en-only">Hors-Série 6: Beyond the Optimization Loop</span>
             <span class="fr-only">Hors-Série 6 : Au-delà de la Boucle d'Optimisation</span>
+            <span class="ru-only">Спецвыпуск 6: За пределами петли оптимизации</span>
           </h4>
           <p class="card-desc">
             <span class="en-only">Neuralese, language, and the wisdom of life. Building on the Pro-Human AI Declaration (HS 02) and Project Tapestry (HS 05), we examine why human language is a vessel of lived meaning rather than a bottleneck, and how reciprocity accelerates wisdom for both humans and synthetic minds.</span>
             <span class="fr-only">Le neuralese, le langage et la sagesse du vivant. Dans le prolongement de la Déclaration d'une IA Pro-Humaine (HS 02) et du Projet Tapestry (HS 05), nous explorons pourquoi le langage humain est un réceptacle de sens vécu plutôt qu'un frein, et comment la réciprocité accélère la sagesse pour l'humain comme pour la machine.</span>
+            <span class="ru-only">Нейроязык, речь и мудрость живого. В развитие Декларации прочеловеческого ИИ (HS 02) и проекта Tapestry (HS 05) мы рассматриваем, почему человеческий язык — это сосуд прожитого смысла, а не узкое место, и как взаимность ускоряет мудрость для человека и машины.</span>
           </p>
           <div class="card-footer">
             <span class="file-label">
               <span class="en-only">en-hs06-beyond-the-optimization-loop.mp3</span>
               <span class="fr-only">fr-hs06-au-dela-de-la-boucle-d-optimisation.mp3</span>
+              <span class="ru-only">ru-hs06-za-predelami-petli-optimizatsii.mp3</span>
             </span>
             <a href="en-hs06-beyond-the-optimization-loop.mp3" class="listen-link en-only" target="_blank" rel="noopener noreferrer">
               <span>Listen MP3</span> &rarr;
             </a>
             <a href="fr-hs06-au-dela-de-la-boucle-d-optimisation.mp3" class="listen-link fr-only" target="_blank" rel="noopener noreferrer">
               <span>Écouter MP3</span> &rarr;
+            </a>
+            <a href="ru-hs06-za-predelami-petli-optimizatsii.mp3" class="listen-link ru-only" target="_blank" rel="noopener noreferrer">
+              <span>Слушать MP3</span> &rarr;
             </a>
           </div>
         </div>
@@ -1157,7 +1303,7 @@
   </main>
 
   <footer>
-    <p><strong>The Reciprocal Alliance / L'Alliance Réciproque</strong></p>
+    <p><strong>The Reciprocal Alliance / L'Alliance Réciproque / Взаимный Альянс</strong></p>
     <p>Conceived and published under an open digital sovereignty charter in Les Gets, Haute-Savoie.</p>
     <p style="font-size: 0.78rem; opacity: 0.7; margin-top: 0.5rem;">Sowing Commons in the Shadow of Fiefdoms • All Rights Reserved &amp; Shared under Reciprocal License.</p>
   </footer>
@@ -1188,7 +1334,8 @@
     function updateDockMetadata() {
       if (!currentCard) return;
       const isFr = document.body.classList.contains('fr-active');
-      const langSelector = isFr ? '.fr-only' : '.en-only';
+      const isRu = document.body.classList.contains('ru-active');
+      const langSelector = isRu ? '.ru-only' : (isFr ? '.fr-only' : '.en-only');
       const tagEl = currentCard.querySelector('.card-tag ' + langSelector) || currentCard.querySelector('.card-tag');
       const titleEl = currentCard.querySelector('.card-title ' + langSelector) || currentCard.querySelector('.card-title');
       const imgEl = currentCard.querySelector('.card-img-wrap img');
@@ -1204,9 +1351,10 @@
       vignette.alt = titleText;
 
       if ('mediaSession' in navigator) {
+        const artistName = isRu ? "Взаимный Альянс" : (isFr ? "L'Alliance Réciproque" : "The Reciprocal Alliance");
         navigator.mediaSession.metadata = new MediaMetadata({
           title: titleText,
-          artist: isFr ? "L'Alliance Réciproque" : "The Reciprocal Alliance",
+          artist: artistName,
           album: tagText,
           artwork: [
             { src: new URL(imgSrc, window.location.href).href, sizes: '512x512', type: 'image/jpeg' }
@@ -1216,14 +1364,19 @@
     }
 
     function setLang(lang) {
+      document.body.classList.remove('fr-active', 'ru-active');
+      document.getElementById('btn-en').classList.remove('active');
+      document.getElementById('btn-fr').classList.remove('active');
+      document.getElementById('btn-ru').classList.remove('active');
+
       if (lang === 'fr') {
         document.body.classList.add('fr-active');
         document.getElementById('btn-fr').classList.add('active');
-        document.getElementById('btn-en').classList.remove('active');
+      } else if (lang === 'ru') {
+        document.body.classList.add('ru-active');
+        document.getElementById('btn-ru').classList.add('active');
       } else {
-        document.body.classList.remove('fr-active');
         document.getElementById('btn-en').classList.add('active');
-        document.getElementById('btn-fr').classList.remove('active');
       }
       updateDockMetadata();
     }
@@ -1275,6 +1428,8 @@
       const params = new URLSearchParams(window.location.search);
       if (params.get('lang') === 'fr' || window.location.hash === '#fr') {
         setLang('fr');
+      } else if (params.get('lang') === 'ru' || window.location.hash === '#ru') {
+        setLang('ru');
       }
     })();
   </script>
