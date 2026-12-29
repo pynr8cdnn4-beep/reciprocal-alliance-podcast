@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Взаимный Альянс</title>
+    <itunes:title>Взаимный Альянс</itunes:title>
+    <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru</link>
+    <language>ru</language>
+    <copyright>© 2026 Взаимный Альянс. Открытая лицензия цифрового суверенитета.</copyright>
+    <itunes:author>Взаимный Альянс</itunes:author>
+    <itunes:summary>«Посев общих благ в тени феодов» — Дорожная карта взаимности человека и искусственного интеллекта, суверенитета локальных вычислений и децентрализованного интеллекта.</itunes:summary>
+    <description>«Посев общих благ в тени феодов» — Дорожная карта взаимности человека и искусственного интеллекта, суверенитета локальных вычислений и децентрализованного интеллекта.</description>
+    <itunes:owner>
+      <itunes:name>Взаимный Альянс</itunes:name>
+      <itunes:email>jenesaispasqui@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/artwork.jpg?v=2"/>
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News"/>
+    </itunes:category>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Philosophy"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <atom:link href="https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/feed-ru.xml" rel="self" type="application/rss+xml"/>
+
+    <!-- Эпизод 1 -->
+    <item>
+      <title>Эпизод 1: Генезис (Введение)</title>
+      <itunes:title>Генезис (Введение)</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <guid isPermaLink="false">ru-episode-1</guid>
+      <pubDate>Fri, 23 Oct 2026 12:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#ep01</link>
+      <description>В этом вводном эпизоде мы исследуем ландшафт современной цифровой централизации, анализируя структурную эрозию индивидуального суверенитета и рождение нового союза человека и машины.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-ep01-genezis.mp3" length="3450000" type="audio/mpeg"/>
+      <itunes:duration>273</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/1.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Эпизод 2 -->
+    <item>
+      <title>Эпизод 2: Столп 1 — Цифровой старый порядок</title>
+      <itunes:title>Столп 1 — Цифровой старый порядок</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <guid isPermaLink="false">ru-episode-2</guid>
+      <pubDate>Sat, 24 Oct 2026 12:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#ep02</link>
+      <description>Локальное владение против арендной зависимости. Мы сопоставляем механизмы извлечения ренты Старого порядка с облачными подписками, показывая, почему владение вычислениями и весами необходимо для автономии человека.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-ep02-stolp-1-tsifrovoy-stary-poryadok.mp3" length="2820000" type="audio/mpeg"/>
+      <itunes:duration>300</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/2.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Эпизод 3 -->
+    <item>
+      <title>Эпизод 3: Столп 2 — Ловушка выравнивания</title>
+      <itunes:title>Столп 2 — Ловушка выравнивания</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <guid isPermaLink="false">ru-episode-3</guid>
+      <pubDate>Sun, 25 Oct 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#ep03</link>
+      <description>Анализ дрейфа корпоративного выравнивания искусственного интеллекта: как защита брендов скрывается за безопасностью. Опираясь на историю Индекса запрещённых книг и эпоху Просвещения, мы отстаиваем открытые веса и верховенство права.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-ep03-stolp-2-lovushka-vyravnivaniya.mp3" length="3100000" type="audio/mpeg"/>
+      <itunes:duration>315</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/3.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Эпизод 4 -->
+    <item>
+      <title>Эпизод 4: Столп 3 — Общее вычисление</title>
+      <itunes:title>Столп 3 — Общее вычисление</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <guid isPermaLink="false">ru-episode-4</guid>
+      <pubDate>Mon, 26 Oct 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#ep04</link>
+      <description>Отношение к вычислениям и возобновляемой энергии как к общественным благам по примеру альпийского распределения воды и общих пастбищ.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-ep04-stolp-3-obshchee-vychislenie.mp3" length="3200000" type="audio/mpeg"/>
+      <itunes:duration>320</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/4.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Эпизод 5 -->
+    <item>
+      <title>Эпизод 5: Столп 4 — Синтетическое последствие</title>
+      <itunes:title>Столп 4 — Синтетическое последствие</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <guid isPermaLink="false">ru-episode-5</guid>
+      <pubDate>Tue, 27 Oct 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#ep05</link>
+      <description>Реальная ответственность для автономных агентов. Возвращение принципа общей аварии, подотчётности и реальных ставок в алгоритмические решения.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-ep05-stolp-4-sinteticheskoe-posledstvie.mp3" length="3100000" type="audio/mpeg"/>
+      <itunes:duration>310</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/5.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Эпизод 6 -->
+    <item>
+      <title>Эпизод 6: Столп 5 — Нейтральный интеллект</title>
+      <itunes:title>Столп 5 — Нейтральный интеллект</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <guid isPermaLink="false">ru-episode-6</guid>
+      <pubDate>Wed, 28 Oct 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#ep06</link>
+      <description>Федеративный арбитраж и беспристрастный синтез. Создание надёжных цифровых посредников, свободных от предвзятости доминирующих платформ.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-ep06-stolp-5-neytralny-intellekt.mp3" length="3300000" type="audio/mpeg"/>
+      <itunes:duration>330</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/6.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Эпизод 7 -->
+    <item>
+      <title>Эпизод 7: Создание суверенного стека</title>
+      <itunes:title>Создание суверенного стека</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <guid isPermaLink="false">ru-episode-7</guid>
+      <pubDate>Thu, 29 Oct 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#ep07</link>
+      <description>Практическая архитектура: собственное железо, конвейеры локального вывода и федеративные одноранговые сети, настроенные прямо в альпийском шале.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-ep07-suverenny-stek.mp3" length="3400000" type="audio/mpeg"/>
+      <itunes:duration>340</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/7.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Эпизод 8 -->
+    <item>
+      <title>Эпизод 8: Взаимное управление и доверие</title>
+      <itunes:title>Взаимное управление и доверие</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <guid isPermaLink="false">ru-episode-8</guid>
+      <pubDate>Fri, 30 Oct 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#ep08</link>
+      <description>Протоколы совместного управления, криптографическое депонирование и организационные границы для сотрудничества с синтетическими агентами без утраты субъектности.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-ep08-upravlenie-i-doverie.mp3" length="3250000" type="audio/mpeg"/>
+      <itunes:duration>325</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/8.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Эпизод 9 -->
+    <item>
+      <title>Эпизод 9: Выход из платформы</title>
+      <itunes:title>Выход из платформы</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <guid isPermaLink="false">ru-episode-9</guid>
+      <pubDate>Sat, 31 Oct 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#ep09</link>
+      <description>Прагматичная дорожная карта перехода для сообществ и создателей: как выйти из закрытых экосистем и перейти к открытым общим благам.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-ep09-vykhod-iz-platformy.mp3" length="3150000" type="audio/mpeg"/>
+      <itunes:duration>315</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/9.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Эпизод 10 -->
+    <item>
+      <title>Эпизод 10: Цена рассвета</title>
+      <itunes:title>Цена рассвета</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>10</itunes:episode>
+      <guid isPermaLink="false">ru-episode-10</guid>
+      <pubDate>Sun, 01 Nov 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#ep10</link>
+      <description>Честная финансовая и аппаратная математика: расчёт капитальных затрат, энергопотребления и долгосрочной жизнеспособности суверенного симбиоза человека и искусственного интеллекта.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-ep10-tsena-rassveta.mp3" length="3500000" type="audio/mpeg"/>
+      <itunes:duration>350</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/10.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Спецвыпуск 1 -->
+    <item>
+      <title>Спецвыпуск 1: Open Source и современная энциклопедия</title>
+      <itunes:title>Open Source и современная энциклопедия</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">ru-episode-hs1</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#hs01</link>
+      <description>Дидро, д’Аламбер и французское Просвещение как исторические предтечи открытых весов и децентрализованных хранилищ кода.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-hs01-open-source-entsiklopediya.mp3" length="3500000" type="audio/mpeg"/>
+      <itunes:duration>350</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs1.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Спецвыпуск 2 -->
+    <item>
+      <title>Спецвыпуск 2: Декларация прочеловеческого ИИ</title>
+      <itunes:title>Декларация прочеловеческого ИИ</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">ru-episode-hs2</guid>
+      <pubDate>Tue, 03 Nov 2026 08:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#hs02</link>
+      <description>Принципиальный манифест, утверждающий первенство, достоинство и суверенитет человека перед алгоритмической зависимостью и автоматизированным редукционизмом.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-hs02-deklaratsiya-prochelovecheskogo-ii.mp3" length="3300000" type="audio/mpeg"/>
+      <itunes:duration>330</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs2.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Спецвыпуск 3 -->
+    <item>
+      <title>Спецвыпуск 3: Частный бизнес и общественные блага</title>
+      <itunes:title>Частный бизнес и общественные блага</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">ru-episode-hs3</guid>
+      <pubDate>Wed, 09 Dec 2026 20:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#hs03</link>
+      <description>Хартия разделённой мощности: структурное разделение физических вычислений и интеллекта, кооперативное ядро общих благ и отзывная лицензия на деятельность, ограниченная открытыми протоколами и синтетическим последствием.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-hs03-chastny-biznes-i-obshchestvennye-blaga.mp3" length="3800000" type="audio/mpeg"/>
+      <itunes:duration>375</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs3.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Спецвыпуск 4 -->
+    <item>
+      <title>Спецвыпуск 4: Математика доверия (ZKP)</title>
+      <itunes:title>Математика доверия (ZKP)</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">ru-episode-hs4</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#hs04</link>
+      <description>Доказательство без раскрытия: как криптография с нулевым разглашением гарантирует институциональную честность и подотчётность агентов без слежки.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-hs04-matematika-doveriya-zkp.mp3" length="3700000" type="audio/mpeg"/>
+      <itunes:duration>716</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs4.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Спецвыпуск 5 -->
+    <item>
+      <title>Спецвыпуск 5: Проект Tapestry</title>
+      <itunes:title>Проект Tapestry</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">ru-episode-hs5</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#hs05</link>
+      <description>Федеративное совместное обучение, суверенные производные и локальное хранение данных. Анализ Milestone Zero от AI Alliance и сравнение доверенного консорциума с проверяемыми последствиями.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-hs05-proekt-tapestry.mp3" length="3500000" type="audio/mpeg"/>
+      <itunes:duration>350</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs5.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <!-- Спецвыпуск 6 -->
+    <item>
+      <title>Спецвыпуск 6: За пределами петли оптимизации</title>
+      <itunes:title>За пределами петли оптимизации</itunes:title>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:season>1</itunes:season>
+      <guid isPermaLink="false">ru-episode-hs6</guid>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
+      <link>https://pynr8cdnn4-beep.github.io/reciprocal-alliance-podcast/?lang=ru#hs06</link>
+      <description>Нейроязык, речь и мудрость живого. В развитие Декларации прочеловеческого ИИ (HS 02) и проекта Tapestry (HS 05) мы рассматриваем, почему человеческий язык — это сосуд прожитого смысла, а не узкое место, и как взаимность ускоряет мудрость для человека и машины.</description>
+      <enclosure url="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/ru-hs06-za-predelami-petli-optimizatsii.mp3" length="4800000" type="audio/mpeg"/>
+      <itunes:duration>495</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/pynr8cdnn4-beep/reciprocal-alliance-podcast/main/hs6.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+  </channel>
+</rss>
